@@ -43,3 +43,7 @@ seconds saved per run × runs per year × years
 ```
 
 In workday mode, a "day" is the configured number of hours, and runs per year use the configured days per year. The break-even point is always shown in calendar time.
+
+## Support
+
+If you find this project useful, you can support it: [☕ Buy me a coffee](https://buymeacoffee.com/fmiguelt).
